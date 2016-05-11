@@ -1,6 +1,6 @@
 ### 组件配置
 
-```
+```php
 'userConfig' => [
     'class' => 'yiiplus\config\UserConfig',
     'db' => 'db',
@@ -11,21 +11,21 @@
 
 首先获取userConfig组件实例：
 
-```
+```php
 $config = Yii::$app->get('userConfig');
 ```
 
 
 添加配置选项
 
-```
+```php
 $result = $config->add($userId, $key, $value);
 ```
 
 
 更新配置选项
 
-```
+```php
 $result = $config->set($userId, $key, $value);
 ```
 
@@ -34,7 +34,7 @@ $result = $config->set($userId, $key, $value);
 
 获取某个用户的某个配置选项
 
-```
+```php
 $config = Yii::$app->get('userConfig');
 $value = $config->get($userId, $key);
 ```
@@ -42,7 +42,7 @@ $value = $config->get($userId, $key);
 
 删除配置选项
 
-```
+```php
 $config = Yii::$app->get('userConfig');
 $result = $config->delete($userId, $key);
 ```
