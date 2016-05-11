@@ -1,4 +1,4 @@
 # Yii Plus guide
 
 + config
-  - [UserConfig](./config-user)
+  - [UserConfig](./config/UserConfig)
