@@ -35,7 +35,6 @@ $result = $config->set($userId, $key, $value);
 获取某个用户的某个配置选项
 
 ```php
-$config = Yii::$app->get('userConfig');
 $value = $config->get($userId, $key);
 ```
 
@@ -43,6 +42,5 @@ $value = $config->get($userId, $key);
 删除配置选项
 
 ```php
-$config = Yii::$app->get('userConfig');
 $result = $config->delete($userId, $key);
 ```
